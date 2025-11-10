@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "childhood-1",
+      "description": "A blurry photo of a baby's first steps.",
+      "imageUrl": "https://images.unsplash.com/photo-1653289205399-60519c606d12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWJ5JTIwc3RlcHN8ZW58MHx8fHwxNzYyNjc0MTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby steps"
+    },
+    {
+      "id": "childhood-2",
+      "description": "A colorful drawing from a child.",
+      "imageUrl": "https://images.unsplash.com/photo-1585435656462-8abb322cbb68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGlsZCUyMGRyYXdpbmd8ZW58MHx8fHwxNzYyNjUxODAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child drawing"
+    },
+    {
+      "id": "school-1",
+      "description": "A picture of a graduation cap.",
+      "imageUrl": "https://images.unsplash.com/photo-1658235081562-a7f50e7e05b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmFkdWF0aW9uJTIwY2FwfGVufDB8fHx8MTc2MjcwNzg2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graduation cap"
+    },
+    {
+      "id": "school-2",
+      "description": "A stack of old textbooks.",
+      "imageUrl": "https://images.unsplash.com/photo-1725869973689-425c74f79a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0ZXh0Ym9va3MlMjBzdGFja3xlbnwwfHx8fDE3NjI2NzM2ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "textbooks stack"
+    },
+    {
+      "id": "youth-1",
+      "description": "Two people holding hands.",
+      "imageUrl": "https://images.unsplash.com/photo-1506014299253-3725319c0f69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob2xkaW5nJTIwaGFuZHN8ZW58MHx8fHwxNzYyNzQ1ODY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holding hands"
+    },
+    {
+      "id": "youth-2",
+      "description": "A desk with a laptop and a coffee cup.",
+      "imageUrl": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b3JrJTIwZGVza3xlbnwwfHx8fDE3NjI3NTA1NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "work desk"
+    },
+    {
+      "id": "middleage-1",
+      "description": "A family laughing together in a park.",
+      "imageUrl": "https://images.unsplash.com/photo-1615723411974-ed6cf1a6180a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFtaWx5JTIwcGFya3xlbnwwfHx8fDE3NjI3NTA1NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family park"
+    },
+    {
+      "id": "middleage-2",
+      "description": "A person hiking on a mountain trail.",
+      "imageUrl": "https://images.unsplash.com/photo-1511225070737-5af5ac9a690d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW91bnRhaW4lMjBoaWtpbmd8ZW58MHx8fHwxNzYyNjkzNjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "oldage-1",
+      "description": "An elderly couple sitting on a bench.",
+      "imageUrl": "https://images.unsplash.com/photo-1514415008039-efa173293080?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGRlcmx5JTIwY291cGxlfGVufDB8fHx8MTc2MjY5NjE1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elderly couple"
+    },
+    {
+      "id": "oldage-2",
+      "description": "A close-up of wrinkled hands holding a teacup.",
+      "imageUrl": "https://images.unsplash.com/photo-1602152563796-29267eb24c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3cmlua2xlZCUyMGhhbmRzfGVufDB8fHx8MTc2Mjc1MDU1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wrinkled hands"
+    }
+  ]
 }
